@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zhengyang (Steven) Su — Research Engineer, Google DeepMind</title>
+  <meta name="description" content="Zhengyang (Steven) Su (苏政阳) is a Research Engineer at Google DeepMind (Gemini for Science), working on Gemini post-training and first and corresponding author of STATIC (KDD 2026, Oral).">
+  <meta name="author" content="Zhengyang Su">
+  <meta name="theme-color" content="#fafaf8">
+  <link rel="canonical" href="https://susuzheng.github.io/">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Open Graph & Social Card -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Zhengyang (Steven) Su — Research Engineer, Google DeepMind">
+  <meta property="og:description" content="Research Engineer at Google DeepMind (Gemini for Science). Gemini post-training across coding, accelerator kernels, and scientific computing. First and corresponding author of STATIC (KDD 2026, Oral).">
+  <meta property="og:url" content="https://susuzheng.github.io/">
+  <meta property="og:site_name" content="Zhengyang Su">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://susuzheng.github.io/assets/portrait.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="600">
+  <meta property="og:image:height" content="600">
+  <meta property="og:image:alt" content="Portrait of Zhengyang (Steven) Su">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Zhengyang (Steven) Su — Research Engineer">
+  <meta name="twitter:description" content="Research Engineer at Google DeepMind (Gemini for Science). Gemini post-training across coding, accelerator kernels, and scientific computing.">
+  <meta name="twitter:image" content="https://susuzheng.github.io/assets/portrait.jpg">
+  <meta name="twitter:image:alt" content="Portrait of Zhengyang (Steven) Su">
+
+  <!-- Structured Data (Schema.org Person) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Zhengyang Su",
+    "alternateName": ["Zhengyang (Steven) Su", "Steven Su", "苏政阳"],
+    "url": "https://susuzheng.github.io/",
+    "image": "https://susuzheng.github.io/assets/portrait.jpg",
+    "email": "mailto:susteven@google.com",
+    "jobTitle": "Research Engineer",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Google DeepMind"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "University of Washington"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Mountain View",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+    },
+    "knowsAbout": [
+      "Gemini Post-Training",
+      "Gemini for Science",
+      "Coding and Accelerator Kernels",
+      "Scientific Computing",
+      "Generative Retrieval",
+      "Constrained Decoding",
+      "Recommender Systems"
+    ],
+    "sameAs": [
+      "https://scholar.google.com/citations?user=IrSvDy0AAAAJ",
+      "https://github.com/susuzheng",
+      "https://www.linkedin.com/in/zhengyangsu",
+      "https://orcid.org/0009-0008-9315-8929",
+      "https://openalex.org/A5145589437"
+    ]
+  }
+  </script>
+
+  <!-- Prevent theme flash before first paint -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var dark = saved === 'dark' || (saved !== 'light' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', dark ? '#0e1011' : '#fafaf8');
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Fonts with clean system fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500&display=swap&text=%E8%8B%8F%E6%94%BF%E9%98%B3">
+
+  <!-- Stylesheets (shared contract with interactive-lab) -->
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="static-demo.css">
+
+  <!-- Scripts (zero external JS dependencies) -->
+  <script defer src="main.js"></script>
+  <script defer src="static-demo.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="wordmark" href="#top">Zhengyang Su</a>
+
+      <nav class="nav-right" aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="#publications">Publications</a></li>
+          <li><a class="nav-link" href="#experience">Experience</a></li>
+          <li><a class="nav-link" href="#systems-lab">Lab<span class="sr-only"> interactive STATIC demo</span></a></li>
+        </ul>
+
+        <div class="nav-controls">
+          <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch to dark mode">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+            </svg>
+          </button>
+
+          <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16"/>
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer" hidden>
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#systems-lab">Lab<span class="sr-only"> interactive STATIC demo</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-name">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <h1 id="hero-name" class="hero-title">Zhengyang Su</h1>
+            <p class="hero-alias-line">
+              (Steven)<span class="hero-alias-sep" aria-hidden="true">&middot;</span><span class="hero-cn" lang="zh-Hans">苏政阳</span>
+            </p>
+
+            <p class="hero-lead">
+              Research Engineer at <strong>Google DeepMind</strong>, <span class="nowrap">post-training</span> <strong>Gemini for Science</strong> across coding, accelerator kernels, and scientific computing.
+            </p>
+
+            <p class="hero-prev">
+              Previously at <strong>YouTube</strong>, shipping billion-user generative retrieval: <a href="#pub-static">STATIC</a> (<em>KDD &rsquo;26 Oral</em>) and <a href="#pub-plum">PLUM</a> (<em>WWW &rsquo;26</em>).
+            </p>
+
+            <ul class="hero-links" aria-label="Profiles and contact">
+              <li><a href="https://scholar.google.com/citations?user=IrSvDy0AAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a></li>
+              <li><a href="https://github.com/susuzheng" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+              <li><a href="https://www.linkedin.com/in/zhengyangsu" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+              <li><a href="mailto:susteven@google.com">Email</a></li>
+            </ul>
+          </div>
+
+          <figure class="hero-portrait">
+            <img src="assets/portrait.jpg" alt="Zhengyang (Steven) Su" width="600" height="600" decoding="async" fetchpriority="high">
+          </figure>
+        </div>
+
+        <div id="hero-morph-root" class="hero-morph-slot"></div>
+      </div>
+    </section>
+
+    <!-- Selected Publications -->
+    <section id="publications" class="section" aria-labelledby="heading-pubs">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="heading-pubs" class="section-title">Selected Publications</h2>
+        </div>
+
+        <ol class="pub-list">
+          <!-- STATIC (KDD 2026) -->
+          <li id="pub-static" class="pub-item">
+            <span class="pub-year">2026</span>
+            <div class="pub-body">
+              <h3 class="pub-title">
+                <a href="https://doi.org/10.1145/3770855.3818506" target="_blank" rel="noopener noreferrer">
+                  Vectorizing the Trie: Efficient Constrained Decoding for LLM-based Generative Retrieval on Accelerators
+                </a>
+              </h3>
+
+              <p class="pub-authors">
+                <span class="author-self">Zhengyang Su</span>*, Isay Katsman*, Yueqi Wang*, Ruining He, Lukasz Heldt, Raghunandan Keshavan, Shao-Chuan Wang, Xinyang Yi, Mingyan Gao, Onkar Dalal, Lichan Hong, Ed H. Chi, Ningren Han
+              </p>
+
+              <p class="pub-venue">
+                <span class="pub-venue-name">KDD 2026</span>, ADS Track &middot; <span class="pub-venue-oral">Oral</span> &middot; First and corresponding author
+              </p>
+
+              <p class="pub-summary">
+                Vectorizes prefix-tree constraints as hybrid dense and CSR matrix ops on TPUs and GPUs (+0.033&nbsp;ms/step, 948&times; over CPU trie, +5.1% 7-day fresh views), adopted by <a href="https://arxiv.org/abs/2611.08804" target="_blank" rel="noopener noreferrer">Shopify</a>.
+              </p>
+
+              <ul class="pub-actions" aria-label="Resources for STATIC">
+                <li><a class="pub-action-link" href="https://arxiv.org/abs/2602.22647" target="_blank" rel="noopener noreferrer">arXiv<span class="sr-only"> preprint for STATIC</span></a></li>
+                <li><a class="pub-action-link" href="https://arxiv.org/pdf/2602.22647" target="_blank" rel="noopener noreferrer">PDF<span class="sr-only"> for STATIC</span></a></li>
+                <li><a class="pub-action-link" href="https://doi.org/10.1145/3770855.3818506" target="_blank" rel="noopener noreferrer">DOI<span class="sr-only"> for STATIC</span></a></li>
+                <li><a class="pub-action-link" href="https://github.com/youtube/static-constraint-decoding" target="_blank" rel="noopener noreferrer">Code<span class="sr-only"> for STATIC on GitHub</span></a></li>
+                <li><a class="pub-action-link" href="https://colab.research.google.com/github/youtube/static-constraint-decoding/blob/main/example.ipynb" target="_blank" rel="noopener noreferrer">Colab<span class="sr-only"> notebook for STATIC</span></a></li>
+                <li><a class="pub-action-link" href="#systems-lab">Interactive lab<span class="sr-only"> for STATIC</span></a></li>
+                <li>
+                  <button class="pub-action-btn" type="button" data-drawer-toggle aria-expanded="false" aria-controls="abs-static">
+                    Abstract<span class="sr-only"> for STATIC</span>
+                  </button>
+                </li>
+                <li>
+                  <button class="pub-action-btn" type="button" data-drawer-toggle aria-expanded="false" aria-controls="bib-static">
+                    BibTeX<span class="sr-only"> for STATIC</span>
+                  </button>
+                </li>
+              </ul>
+
+              <div id="abs-static" class="pub-drawer" hidden>
+                <div class="pub-drawer-inner">
+                  <div class="drawer-surface">
+                    <div class="drawer-head">
+                      <span class="drawer-label">Abstract &middot; arXiv:2602.22647v3</span>
+                    </div>
+                    <p class="abstract-text">
+                      Generative retrieval has emerged as a powerful paradigm for LLM-based recommendation. However, industrial recommender systems often benefit from restricting the output space to a constrained subset of items based on business logic (e.g. enforcing content freshness or product category), which standard autoregressive decoding cannot natively support. Moreover, existing constrained decoding methods that make use of prefix trees (Tries) incur severe latency penalties on hardware accelerators (TPUs/GPUs). In this work, we introduce STATIC (Sparse Transition Matrix-Accelerated Trie Index for Constrained Decoding), an efficient and scalable constrained decoding technique designed specifically for high-throughput LLM-based generative retrieval on TPUs/GPUs. By flattening the prefix tree into a static Compressed Sparse Row (CSR) matrix, we transform irregular tree traversals into fully vectorized sparse matrix operations, unlocking massive efficiency gains on hardware accelerators. We deploy STATIC on a large-scale industrial video recommendation platform serving billions of users. STATIC produces significant product metric impact with minimal latency overhead (0.033 ms per step and 0.25% of inference time), achieving a 948x speedup over a CPU trie implementation and a 47-1033x speedup over a hardware-accelerated binary-search baseline. Furthermore, the runtime overhead of STATIC remains extremely low across a wide range of practical configurations. To the best of our knowledge, STATIC enables the first production-scale deployment of strictly constrained generative retrieval. In addition, evaluation on academic benchmarks demonstrates that STATIC can considerably improve cold-start performance for generative retrieval. Our code is available at <a href="https://github.com/youtube/static-constraint-decoding" target="_blank" rel="noopener noreferrer">https://github.com/youtube/static-constraint-decoding</a>.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div id="bib-static" class="pub-drawer" hidden>
+                <div class="pub-drawer-inner">
+                  <div class="drawer-surface">
+                    <div class="drawer-head">
+                      <span class="drawer-label">su2026static</span>
+                      <button class="copy-btn" type="button" data-copy-target="bib-static-code" aria-label="Copy BibTeX for STATIC">Copy</button>
+                    </div>
+                    <pre id="bib-static-code" class="bibtex-pre">@inproceedings{su2026static,
+  author    = {Su, Zhengyang and Katsman, Isay and Wang, Yueqi and He, Ruining and Heldt, Lukasz and Keshavan, Raghunandan and Wang, Shao-Chuan and Yi, Xinyang and Gao, Mingyan and Dalal, Onkar and Hong, Lichan and Chi, Ed H. and Han, Ningren},
+  title     = {Vectorizing the Trie: Efficient Constrained Decoding for LLM-based Generative Retrieval on Accelerators},
+  booktitle = {Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2},
+  series    = {KDD '26},
+  pages     = {8009--8020},
+  year      = {2026},
+  publisher = {Association for Computing Machinery},
+  doi       = {10.1145/3770855.3818506},
+  url       = {https://doi.org/10.1145/3770855.3818506}
+}</pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- PLUM (WWW 2026) -->
+          <li id="pub-plum" class="pub-item">
+            <span class="pub-year">2026</span>
+            <div class="pub-body">
+              <h3 class="pub-title">
+                <a href="https://doi.org/10.1145/3774904.3792802" target="_blank" rel="noopener noreferrer">
+                  PLUM: Adapting Pre-trained Language Models for Industrial-scale Generative Recommendations
+                </a>
+              </h3>
+
+              <p class="pub-authors">
+                Ruining He&dagger;, Lukasz Heldt&dagger;, Lichan Hong&dagger;, Raghunandan Keshavan&dagger;, Shifan Mao&dagger;, Nikhil Mehta&dagger;, <span class="author-self">Zhengyang Su</span>&dagger;, Alicia Tsai&dagger;, Yueqi Wang&dagger;, Shao-Chuan Wang&dagger;, Xinyang Yi&dagger;<span class="authors-compact">, et al. </span><span class="authors-extra" hidden>, Lexi Baugher, Baykal Cakici, Ed Chi, Cristos Goodrow, Ningren Han, He Ma, Romer Rosales, Abby Van Soest, Devansh Tandon, Su-Lin Wu, Weilong Yang, Yilin Zheng </span><button class="authors-toggle" type="button" data-authors-toggle aria-expanded="false" data-label-expand="(+12 authors)" data-label-collapse="(show core 11)">(+12 authors)</button>
+              </p>
+
+              <p class="pub-venue">
+                <span class="pub-venue-name">WWW 2026</span>, Industry Track &middot; Core contributor
+              </p>
+
+              <p class="pub-summary">
+                Adapts a ~4.2B-parameter MoE model (&gt;900M activated) to billion-user video recommendation using Semantic IDs and continued pre-training (+4.96% Shorts panel CTR, &lt;0.55&times; training compute).
+              </p>
+
+              <ul class="pub-actions" aria-label="Resources for PLUM">
+                <li><a class="pub-action-link" href="https://arxiv.org/abs/2510.07784" target="_blank" rel="noopener noreferrer">arXiv<span class="sr-only"> preprint for PLUM</span></a></li>
+                <li><a class="pub-action-link" href="https://arxiv.org/pdf/2510.07784" target="_blank" rel="noopener noreferrer">PDF<span class="sr-only"> for PLUM</span></a></li>
+                <li><a class="pub-action-link" href="https://doi.org/10.1145/3774904.3792802" target="_blank" rel="noopener noreferrer">DOI<span class="sr-only"> for PLUM</span></a></li>
+                <li>
+                  <button class="pub-action-btn" type="button" data-drawer-toggle aria-expanded="false" aria-controls="abs-plum">
+                    Abstract<span class="sr-only"> for PLUM</span>
+                  </button>
+                </li>
+                <li>
+                  <button class="pub-action-btn" type="button" data-drawer-toggle aria-expanded="false" aria-controls="bib-plum">
+                    BibTeX<span class="sr-only"> for PLUM</span>
+                  </button>
+                </li>
+              </ul>
+
+              <div id="abs-plum" class="pub-drawer" hidden>
+                <div class="pub-drawer-inner">
+                  <div class="drawer-surface">
+                    <div class="drawer-head">
+                      <span class="drawer-label">Abstract &middot; arXiv:2510.07784v1</span>
+                    </div>
+                    <p class="abstract-text">
+                      Large Language Models (LLMs) pose a new paradigm of modeling and computation for information tasks. Recommendation systems are a critical application domain poised to benefit significantly from the sequence modeling capabilities and world knowledge inherent in these large models. In this paper, we introduce PLUM, a framework designed to adapt pre-trained LLMs for industry-scale recommendation tasks. PLUM consists of item tokenization using Semantic IDs, continued pre-training (CPT) on domain-specific data, and task-specific fine-tuning for recommendation objectives. For fine-tuning, we focus particularly on generative retrieval, where the model is directly trained to generate Semantic IDs of recommended items based on user context. We conduct comprehensive experiments on large-scale internal video recommendation datasets. Our results demonstrate that PLUM achieves substantial improvements for retrieval compared to a heavily-optimized production model built with large embedding tables. We also present a scaling study for the model's retrieval performance, our learnings about CPT, a few enhancements to Semantic IDs, along with an overview of the training and inference methods that enable launching this framework to billions of users in YouTube.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div id="bib-plum" class="pub-drawer" hidden>
+                <div class="pub-drawer-inner">
+                  <div class="drawer-surface">
+                    <div class="drawer-head">
+                      <span class="drawer-label">he2026plum</span>
+                      <button class="copy-btn" type="button" data-copy-target="bib-plum-code" aria-label="Copy BibTeX for PLUM">Copy</button>
+                    </div>
+                    <pre id="bib-plum-code" class="bibtex-pre">@inproceedings{he2026plum,
+  author    = {He, Ruining and Heldt, Lukasz and Hong, Lichan and Keshavan, Raghunandan and Mao, Shifan and Mehta, Nikhil and Su, Zhengyang and Tsai, Alicia and Wang, Yueqi and Wang, Shao-Chuan and Yi, Xinyang and Baugher, Lexi and Cakici, Baykal and Chi, Ed and Goodrow, Cristos and Han, Ningren and Ma, He and Rosales, Romer and {Van Soest}, Abby and Tandon, Devansh and Wu, Su-Lin and Yang, Weilong and Zheng, Yilin},
+  title     = {PLUM: Adapting Pre-trained Language Models for Industrial-scale Generative Recommendations},
+  booktitle = {Proceedings of the ACM Web Conference 2026},
+  series    = {WWW '26},
+  pages     = {8093--8104},
+  year      = {2026},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  doi       = {10.1145/3774904.3792802},
+  url       = {https://doi.org/10.1145/3774904.3792802}
+}</pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- User Feedback Alignment (ACL 2025) -->
+          <li id="pub-ufa" class="pub-item">
+            <span class="pub-year">2025</span>
+            <div class="pub-body">
+              <h3 class="pub-title">
+                <a href="https://aclanthology.org/2025.acl-industry.70/" target="_blank" rel="noopener noreferrer">
+                  User Feedback Alignment for LLM-powered Exploration in Large-scale Recommendation Systems
+                </a>
+              </h3>
+
+              <p class="pub-authors">
+                Jianling Wang*, Yifan Liu*, Yinghao Sun, Xuejian Ma, Yueqi Wang, He Ma, <span class="author-self">Zhengyang Su</span>, Minmin Chen, Mingyan Gao, Onkar Dalal, Ed H. Chi, Lichan Hong, Ningren Han, Haokai Lu
+              </p>
+
+              <p class="pub-venue">
+                <span class="pub-venue-name">ACL 2025</span>, Industry Track &middot; <span class="pub-venue-oral">Oral</span>
+              </p>
+
+              <p class="pub-summary">
+                Decouples novelty generation and preference alignment via Best-of-N inference-time scaling, raising both user satisfaction and exploration breadth at YouTube scale.
+              </p>
+
+              <ul class="pub-actions" aria-label="Resources for User Feedback Alignment">
+                <li><a class="pub-action-link" href="https://aclanthology.org/2025.acl-industry.70/" target="_blank" rel="noopener noreferrer">ACL Anthology<span class="sr-only"> page for User Feedback Alignment</span></a></li>
+                <li><a class="pub-action-link" href="https://aclanthology.org/2025.acl-industry.70.pdf" target="_blank" rel="noopener noreferrer">PDF<span class="sr-only"> for User Feedback Alignment</span></a></li>
+                <li><a class="pub-action-link" href="https://arxiv.org/abs/2504.05522" target="_blank" rel="noopener noreferrer">arXiv<span class="sr-only"> preprint for User Feedback Alignment</span></a></li>
+                <li><a class="pub-action-link" href="https://doi.org/10.18653/v1/2025.acl-industry.70" target="_blank" rel="noopener noreferrer">DOI<span class="sr-only"> for User Feedback Alignment</span></a></li>
+                <li>
+                  <button class="pub-action-btn" type="button" data-drawer-toggle aria-expanded="false" aria-controls="abs-ufa">
+                    Abstract<span class="sr-only"> for User Feedback Alignment</span>
+                  </button>
+                </li>
+                <li>
+                  <button class="pub-action-btn" type="button" data-drawer-toggle aria-expanded="false" aria-controls="bib-ufa">
+                    BibTeX<span class="sr-only"> for User Feedback Alignment</span>
+                  </button>
+                </li>
+              </ul>
+
+              <div id="abs-ufa" class="pub-drawer" hidden>
+                <div class="pub-drawer-inner">
+                  <div class="drawer-surface">
+                    <div class="drawer-head">
+                      <span class="drawer-label">Abstract &middot; arXiv:2504.05522v4</span>
+                    </div>
+                    <p class="abstract-text">
+                      Exploration, the act of broadening user experiences beyond their established preferences, is challenging in large-scale recommendation systems due to feedback loops and limited signals on user exploration patterns. Large Language Models (LLMs) offer potential solutions by leveraging their world knowledge to recommend novel content outside these loops. A key challenge is aligning LLMs with user preferences while preserving their knowledge and reasoning. To enhance planning for new user interests using LLMs, this paper introduces a novel approach that combines hierarchical planning with LLM inference-time scaling. This method aims to improve recommendation relevancy without compromising novelty. We decouple novelty and user-alignment, training separate LLMs for each objective. We then scale up the novelty-focused LLM's inference and select the best-of-n predictions using the user-aligned LLM. Live experiments demonstrate efficacy, showing significant gains in both user satisfaction (measured by watch activity and active user counts) and exploration diversity.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div id="bib-ufa" class="pub-drawer" hidden>
+                <div class="pub-drawer-inner">
+                  <div class="drawer-surface">
+                    <div class="drawer-head">
+                      <span class="drawer-label">wang-etal-2025-user</span>
+                      <button class="copy-btn" type="button" data-copy-target="bib-ufa-code" aria-label="Copy BibTeX for User Feedback Alignment">Copy</button>
+                    </div>
+                    <pre id="bib-ufa-code" class="bibtex-pre">@inproceedings{wang-etal-2025-user,
+    title = "User Feedback Alignment for {LLM}-powered Exploration in Large-scale Recommendation Systems",
+    author = "Wang, Jianling  and
+      Liu, Yifan  and
+      Sun, Yinghao  and
+      Ma, Xuejian  and
+      Wang, Yueqi  and
+      Ma, He  and
+      Su, Zhengyang  and
+      Chen, Minmin  and
+      Gao, Mingyan  and
+      Dalal, Onkar  and
+      Chi, Ed H.  and
+      Hong, Lichan  and
+      Han, Ningren  and
+      Lu, Haokai",
+    editor = "Rehm, Georg  and
+      Li, Yunyao",
+    booktitle = "Proceedings of the 63rd Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 6: Industry Track)",
+    month = jul,
+    year = "2025",
+    address = "Vienna, Austria",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2025.acl-industry.70/",
+    doi = "10.18653/v1/2025.acl-industry.70",
+    pages = "996--1003",
+    ISBN = "979-8-89176-288-6"
+}</pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ol>
+
+        <p class="pub-legend">* Equal contribution. &dagger; Core contributors listed alphabetically (11 of 23 authors).</p>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section id="experience" class="section" aria-labelledby="heading-exp">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="heading-exp" class="section-title">Experience &amp; Education</h2>
+        </div>
+
+        <ul class="record-list">
+          <li class="record-item">
+            <span class="record-period">2026 &ndash; Present</span>
+            <div>
+              <div class="record-head">
+                <div class="record-org">
+                  Google DeepMind &middot; <span class="record-role">Research Engineer, Gemini for Science</span>
+                </div>
+                <span class="record-loc">Mountain View, CA</span>
+              </div>
+              <p class="record-note">
+                Gemini post-training across coding, accelerator kernels, and scientific computing.
+              </p>
+            </div>
+          </li>
+
+          <li class="record-item">
+            <span class="record-period">2024 &ndash; 2026</span>
+            <div>
+              <div class="record-head">
+                <div class="record-org">
+                  YouTube &middot; <span class="record-role">Software Engineer, Generative Retrieval</span>
+                </div>
+                <span class="record-loc">Mountain View, CA</span>
+              </div>
+              <p class="record-note">
+                Built and shipped generative retrieval and accelerator-native constrained decoding systems for Shorts.
+              </p>
+            </div>
+          </li>
+
+          <li class="record-item">
+            <span class="record-period">2018 &ndash; 2022</span>
+            <div>
+              <div class="record-head">
+                <div class="record-org">
+                  University of Washington &middot; <span class="record-role">M.S. &amp; B.S. in Computer Science</span>
+                </div>
+                <span class="record-loc">Seattle, WA</span>
+              </div>
+              <p class="record-note">
+                <em>Summa Cum Laude</em> (GPA 3.98 / 4.00). Thesis: <em>TaskBase</em> (advised by Alex Ratner). ICPC Pacific Northwest Regional contestant.
+              </p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Interactive Lab (STATIC) -->
+    <section id="systems-lab" class="section" aria-labelledby="heading-lab">
+      <div class="container">
+        <div class="lab-intro">
+          <div class="lab-heading-wrap">
+            <h2 id="heading-lab" class="section-title">STATIC: Vectorizing the Trie</h2>
+            <p class="lab-lead">
+              An interactive walkthrough of constrained decoding on accelerators. Step through how STATIC flattens prefix trees into a hybrid dense and CSR sparse transition index for branchless TPU/GPU masking, contrasted with a pointer-trie baseline.
+            </p>
+          </div>
+          <div class="lab-links">
+            <a href="https://arxiv.org/abs/2602.22647" target="_blank" rel="noopener noreferrer">arXiv<span class="sr-only"> paper for STATIC</span></a>
+            <a href="https://github.com/youtube/static-constraint-decoding" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> repository for STATIC</span></a>
+          </div>
+        </div>
+
+        <div id="static-demo-root" class="lab-mount"></div>
+        <noscript>
+          <div class="lab-noscript">
+            Enable JavaScript to use the interactive STATIC constrained-decoding walkthrough, or inspect the paper
+            (<a href="https://arxiv.org/abs/2602.22647">arXiv:2602.22647</a>) and reference implementation on
+            <a href="https://github.com/youtube/static-constraint-decoding">GitHub</a>.
+          </div>
+        </noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Zhengyang Su</span>
+      <ul class="footer-links" aria-label="Footer links">
+        <li><a href="https://scholar.google.com/citations?user=IrSvDy0AAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a></li>
+        <li><a href="https://github.com/susuzheng" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/zhengyangsu" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="mailto:susteven@google.com">Email</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <div id="live-status" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
