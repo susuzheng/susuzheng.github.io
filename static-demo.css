@@ -7,40 +7,40 @@
    ========================================================================== */
 
 .sd-root {
-  /* Palette bindings (inherit site tokens with warm-paper Swiss fallbacks) */
-  --sd-paper: var(--bg, #fafaf8);
+  /* Palette bindings (inherit Atelier tokens with porcelain/bronze fallbacks) */
+  --sd-paper: var(--bg, #f9f9f8);
   --sd-surface: var(--bg-elevated, #ffffff);
-  --sd-subtle: var(--bg-subtle, #f1f0ec);
-  --sd-ink: var(--text, #141413);
-  --sd-muted: var(--text-muted, #4d4d49);
-  --sd-faint: var(--text-faint, #5b5b56);
-  --sd-rule: var(--border, rgba(20, 20, 19, 0.12));
-  --sd-rule-strong: var(--border-strong, rgba(20, 20, 19, 0.26));
+  --sd-subtle: var(--bg-subtle, #f1f1ee);
+  --sd-ink: var(--text, #121214);
+  --sd-muted: var(--text-muted, #52525b);
+  --sd-faint: var(--text-faint, #595962);
+  --sd-rule: var(--border, rgba(18, 18, 20, 0.11));
+  --sd-rule-strong: var(--border-strong, rgba(18, 18, 20, 0.25));
 
-  /* Beam 0 (primary pine/teal accent from shared site contract) */
-  --sd-b0: var(--accent, #146354);
-  --sd-b0-soft: var(--accent-soft, rgba(20, 99, 84, 0.08));
-  --sd-b0-wash: rgba(20, 99, 84, 0.13);
-  --sd-b0-text: var(--accent-text, #0d4f43);
+  /* Beam 0 (primary warm-bronze accent aligned with site token) */
+  --sd-b0: var(--accent, #7d5d2b);
+  --sd-b0-soft: var(--accent-soft, rgba(125, 93, 43, 0.09));
+  --sd-b0-wash: rgba(125, 93, 43, 0.14);
+  --sd-b0-text: var(--accent-text, #63471d);
   --sd-b0-ink: #ffffff;
 
-  /* Beam 1 (quiet warm ochre accent, distinct from teal & vermilion) */
-  --sd-b1: #8f4c12;
-  --sd-b1-soft: rgba(143, 76, 18, 0.075);
-  --sd-b1-wash: rgba(143, 76, 18, 0.13);
-  --sd-b1-text: #6e3809;
+  /* Beam 1 (distinct cool architectural slate-blue accent) */
+  --sd-b1: #3b556e;
+  --sd-b1-soft: rgba(59, 85, 110, 0.08);
+  --sd-b1-wash: rgba(59, 85, 110, 0.14);
+  --sd-b1-text: #2b4156;
   --sd-b1-ink: #ffffff;
 
   /* Pruned / baseline indicator (restrained editorial vermilion) */
   --sd-danger: var(--danger, #9e2f26);
-  --sd-danger-soft: var(--danger-soft, rgba(158, 47, 38, 0.065));
+  --sd-danger-soft: var(--danger-soft, rgba(158, 47, 38, 0.07));
   --sd-danger-text: #86251d;
 
   /* Hairline hatch for speculative masked CSR reads */
-  --sd-hatch-b0: rgba(20, 99, 84, 0.09);
-  --sd-hatch-b1: rgba(143, 76, 18, 0.095);
-  --sd-hatch-neutral: rgba(20, 20, 19, 0.055);
-  --sd-pad-tint: rgba(20, 20, 19, 0.03);
+  --sd-hatch-b0: rgba(125, 93, 43, 0.10);
+  --sd-hatch-b1: rgba(59, 85, 110, 0.10);
+  --sd-hatch-neutral: rgba(18, 18, 20, 0.055);
+  --sd-pad-tint: rgba(18, 18, 20, 0.03);
 
   --sd-sans: var(--font-sans, 'Inter', ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif);
   --sd-display: var(--font-display, var(--font-sans, 'Inter', ui-sans-serif, sans-serif));
@@ -57,26 +57,26 @@
 }
 
 [data-theme="dark"] .sd-root {
-  --sd-b0: var(--accent, #56c7ae);
-  --sd-b0-soft: var(--accent-soft, rgba(86, 199, 174, 0.1));
-  --sd-b0-wash: rgba(86, 199, 174, 0.16);
-  --sd-b0-text: var(--accent-text, #70dbc3);
-  --sd-b0-ink: #071b17;
+  --sd-b0: var(--accent, #d6b98c);
+  --sd-b0-soft: var(--accent-soft, rgba(214, 185, 140, 0.12));
+  --sd-b0-wash: rgba(214, 185, 140, 0.14);
+  --sd-b0-text: var(--accent-text, #e8cfa6);
+  --sd-b0-ink: #0e0c09;
 
-  --sd-b1: #d89c4e;
-  --sd-b1-soft: rgba(216, 156, 78, 0.1);
-  --sd-b1-wash: rgba(216, 156, 78, 0.16);
-  --sd-b1-text: #ecc07c;
-  --sd-b1-ink: #1e1305;
+  --sd-b1: #8fb1d4;
+  --sd-b1-soft: rgba(143, 177, 212, 0.11);
+  --sd-b1-wash: rgba(143, 177, 212, 0.14);
+  --sd-b1-text: #b5cee6;
+  --sd-b1-ink: #090d12;
 
-  --sd-danger: var(--danger, #e87870);
-  --sd-danger-soft: var(--danger-soft, rgba(232, 120, 112, 0.1));
-  --sd-danger-text: #f59c95;
+  --sd-danger: var(--danger, #e5827a);
+  --sd-danger-soft: var(--danger-soft, rgba(229, 130, 122, 0.11));
+  --sd-danger-text: #f5a19a;
 
-  --sd-hatch-b0: rgba(86, 199, 174, 0.12);
-  --sd-hatch-b1: rgba(216, 156, 78, 0.13);
-  --sd-hatch-neutral: rgba(236, 236, 233, 0.07);
-  --sd-pad-tint: rgba(236, 236, 233, 0.035);
+  --sd-hatch-b0: rgba(214, 185, 140, 0.12);
+  --sd-hatch-b1: rgba(143, 177, 212, 0.12);
+  --sd-hatch-neutral: rgba(244, 244, 242, 0.07);
+  --sd-pad-tint: rgba(244, 244, 242, 0.035);
 }
 
 .sd-root *,
@@ -1943,7 +1943,7 @@
   max-width: 100%;
   min-width: 0;
   margin: 0;
-  color: var(--text, #141413);
+  color: var(--text, #121214);
   font-family: var(--font-sans, 'Inter', ui-sans-serif, -apple-system, sans-serif);
 }
 
@@ -1951,8 +1951,8 @@
   position: relative;
   width: 100%;
   height: 196px;
-  border-top: 1px solid var(--border, rgba(20, 20, 19, 0.12));
-  border-bottom: 1px solid var(--border, rgba(20, 20, 19, 0.12));
+  border-top: 1px solid var(--border, rgba(18, 18, 20, 0.11));
+  border-bottom: 1px solid var(--border, rgba(18, 18, 20, 0.11));
   background: transparent;
   cursor: pointer;
   touch-action: pan-y;
@@ -1995,25 +1995,25 @@
   font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
   font-size: 0.72rem;
   font-weight: 500;
-  color: var(--text-muted, #4d4d49);
+  color: var(--text-muted, #52525b);
   cursor: pointer;
   white-space: nowrap;
   transition: color 140ms ease, border-color 140ms ease;
 }
 
 .sd-hm-btn:hover {
-  color: var(--text, #141413);
+  color: var(--text, #121214);
 }
 
 .sd-hm-btn[aria-pressed="true"] {
-  color: var(--accent-text, #0d4f43);
-  border-bottom-color: var(--accent, #146354);
+  color: var(--accent-text, #63471d);
+  border-bottom-color: var(--accent, #7d5d2b);
   font-weight: 600;
 }
 
 .sd-hm-btn:focus-visible,
 .sd-hm-link:focus-visible {
-  outline: 2px solid var(--accent, #146354);
+  outline: 2px solid var(--accent, #7d5d2b);
   outline-offset: 3px;
   border-radius: 2px;
 }
@@ -2023,7 +2023,7 @@
   display: inline-block;
   width: 34px;
   height: 1px;
-  background: var(--border-strong, rgba(20, 20, 19, 0.26));
+  background: var(--border-strong, rgba(18, 18, 20, 0.25));
   flex-shrink: 0;
   vertical-align: middle;
 }
@@ -2034,7 +2034,7 @@
   top: -0.5px;
   height: 2px;
   width: 0%;
-  background: var(--accent, #146354);
+  background: var(--accent, #7d5d2b);
 }
 
 .sd-hm-thumb {
@@ -2044,13 +2044,13 @@
   width: 5px;
   height: 5px;
   border-radius: 50%;
-  background: var(--accent, #146354);
+  background: var(--accent, #7d5d2b);
   transform: translate(-50%, -50%);
 }
 
 .sd-hm-hint {
   font-size: 0.7rem;
-  color: var(--text-faint, #5b5b56);
+  color: var(--text-faint, #595962);
   margin-left: 0.35rem;
   white-space: nowrap;
 }
@@ -2064,17 +2064,17 @@
 .sd-hm-link {
   font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
   font-size: 0.72rem;
-  color: var(--text-muted, #4d4d49);
+  color: var(--text-muted, #52525b);
   text-decoration: underline;
   text-underline-offset: 3px;
-  text-decoration-color: var(--border-strong, rgba(20, 20, 19, 0.26));
+  text-decoration-color: var(--border-strong, rgba(18, 18, 20, 0.25));
   white-space: nowrap;
   transition: color 140ms ease, text-decoration-color 140ms ease;
 }
 
 .sd-hm-link:hover {
-  color: var(--accent-text, #0d4f43);
-  text-decoration-color: var(--accent, #146354);
+  color: var(--accent-text, #63471d);
+  text-decoration-color: var(--accent, #7d5d2b);
 }
 
 .sd-hm-sr {
